@@ -21,7 +21,7 @@ Malgré la signature de la '''paix d'Amiens''' en 1802 avec le Royaume-Uni, les 
 Cette période est marquée par les grandes victoires de la '''Grande Armée''', fondées sur la vitesse de manœuvre et la stratégie de Napoléon.
 
 === La Troisième et Quatrième Coalition (1805–1807) ===
-* '''Austerlitz (1805)''' : Malgré la défaite navale de Trafalgar, Napoléon écrase les forces austro-russes lors de la célèbre [[Bataille d'Austerlitz|bataille d'Austerlitz]] le 2 décembre 1805.
+* '''Austerlitz (1805)''' : Malgré la défaite navale de Trafalgar, Napoléon écrase les forces austro-russes lors de la célèbre [[Bataille d'Austerlitz (1805)|bataille d'Austerlitz]] le 2 décembre 1805.
 * '''Iéna et Friedland (1806–1807)''' : La Prusse est rapidement vaincue à Iéna, puis la victoire de Friedland contre la Russie mène aux '''traités de Tilsit''', scellant une alliance temporaire entre Napoléon et le tsar Alexandre Ier.
 
 === Le Blocus continental et la guerre d'Espagne ===
@@ -32,7 +32,7 @@ Pour ruiner l'économie britannique, Napoléon instaure le '''Blocus continental
 == 3. Le déclin et la chute (1812–1814) ==
 
 === La Campagne de Russie (1812) ===
-En 1812, l'alliance avec la Russie rompt. Napoléon envahit l'Empire russe à la tête de 600 000 hommes. Face à la politique de la terre brûlée appliquée par les Russes et aux difficultés logistiques, la tragique [[Campagne de Russie|retraite de Russie]] sous des températures glaciales détruit la quasi-totalité de l'armée française.
+En 1812, l'alliance avec la Russie rompt. Napoléon envahit l'Empire russe à la tête de 600 000 hommes. Face à la politique de la terre brûlée appliquée par les Russes et aux difficultés logistiques, la tragique [[Campagne de Russie (1812)|retraite de Russie]] sous des températures glaciales détruit la quasi-totalité de l'armée française.
 
 === La Campagne d'Allemagne et de France (1813–1814) ===
 L'Europe entière se coalise contre la France :

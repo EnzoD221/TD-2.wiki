@@ -1,4 +1,3 @@
-# == La Bataille d'Austerlitz (2 décembre 1805) ==
 
 La '''bataille d'Austerlitz''', surnommée la « bataille des Trois Empereurs », est l'un des chefs-d'œuvre tactiques et militaires de Napoléon Ier.
 

@@ -18,8 +18,8 @@ Malgré la signature de la '''paix d'Amiens''' en 1802 avec le Royaume-Uni, les 
 Cette période est marquée par les grandes victoires de la '''Grande Armée''', fondées sur la vitesse de manœuvre et la stratégie de Napoléon.
 
 === La Troisième et Quatrième Coalition (1805–1807) ===
-* '''Austerlitz (1805)''' : Malgré la défaite navale de Trafalgar, Napoléon écrase les forces austro-russes lors de la célèbre [[Bataille d'Austerlitz (1805)|Bataille d'Austerlitz]] le 2 décembre 1805.
-* '''Iéna et Friedland (1806–1807)''' : La Prusse est rapidement vaincue à [[Bataille d'Iena et Friedland|Iéna]], puis la victoire de [[Bataille d'Iena et Friedland|Friedland]] contre la Russie mène aux '''traités de Tilsit''', scellant une alliance temporaire entre Napoléon et le tsar Alexandre Ier.
+* '''Austerlitz (1805)''' : malgré la défaite navale de Trafalgar, Napoléon écrase les forces austro-russes lors de la célèbre [[Bataille d'Austerlitz (1805)|Bataille d'Austerlitz]] le 2 décembre 1805.
+* '''Iéna et Friedland (1806–1807)''' : la Prusse est rapidement vaincue à [[Bataille d'Iena et Friedland|Iéna]], puis la victoire de [[Bataille d'Iena et Friedland|Friedland]] contre la Russie mène aux '''traités de Tilsit''', scellant une alliance temporaire entre Napoléon et le tsar Alexandre Ier.
 
 === Le Blocus continental et la guerre d'Espagne ===
 Pour ruiner l'économie britannique, Napoléon instaure le '''Blocus continental'''. Cette politique le pousse à intervenir dans la péninsule Ibérique en 1808. La guerre d'Espagne se transforme rapidement en un conflit d'usure sanglant face à une guérilla opiniâtre.
@@ -33,8 +33,8 @@ En 1812, l'alliance avec la Russie rompt. Napoléon envahit l'Empire russe à la
 
 === La Campagne d'Allemagne et de France (1813–1814) ===
 L'Europe entière se coalise contre la France :
-* '''Bataille de Leipzig (1813)''' : La défaite française lors de la [[La Bataille de Leipzig (1813)|« Bataille des Nations »]] entraîne la perte du contrôle de l'Allemagne.
-* '''Première abdication (1814)''' : Malgré une défense acharnée durant la Campagne de France, Paris tombe en mars 1814. Napoléon abdique et se retrouve exilé sur l'île d'Elbe.
+* '''Bataille de Leipzig (1813)''' : la défaite française lors de la [[La Bataille de Leipzig (1813)|« Bataille des Nations »]] entraîne la perte du contrôle de l'Allemagne.
+* '''Première abdication (1814)''' : malgré une défense acharnée durant la Campagne de France, Paris tombe en mars 1814. Napoléon abdique et se retrouve exilé sur l'île d'Elbe.
 
 ----
 
@@ -48,15 +48,17 @@ Le 18 juin 1815, l'armée française est définitivement vaincue à la '''batail
 
 == 5. Bilan et héritage ==
 
-* '''Politique''' : [[Le Congrès de Vienne (1814–1815)|Le Congrès de Vienne (1815)]] redessine les frontières européennes et rétablit l'équilibre monarchique.
-* '''Juridique''' : La diffusion du '''Code civil''' modernise les institutions juridiques et abolit les privilèges féodaux dans de nombreuses régions d'Europe.
-* '''Militaire''' : Naissance de la guerre moderne basée sur la conscription de masse.
+* '''Politique''' : [[Le Congrès de Vienne (1814–1815)|le Congrès de Vienne (1815)]] redessine les frontières européennes et rétablit l'équilibre monarchique.
+* '''Juridique''' : la diffusion du '''Code civil''' modernise les institutions juridiques et abolit les privilèges féodaux dans de nombreuses régions d'Europe.
+* '''Militaire''' : naissance de la guerre moderne basée sur la conscription de masse.
 
 ----
 
 == 6. Sources et bibliographie ==
 
- « Impossible n'est pas français. » — Citation attribuée à Napoléon Bonaparte 
+* « La victoire n'est pas toujours gagner la bataille... mais s'élever à chaque fois que vous tombez. » — Napoléon Bonaparte 
+* « N'interrompez jamais votre ennemi lorsqu'il fait une erreur. » — Napoléon Bonaparte 
+* <s>« Je ne crains pas une armée de lions menée par un mouton ; je crains une armée de moutons menée par un lion. » — Napoléon Bonaparte</s>
 
 * Jean Tulard, ''Napoléon ou le mythe du sauveur'', Éditions Fayard.
 * Thierry Lentz, ''Le Grand Empire (1804–1815)'', Éditions Perrin.

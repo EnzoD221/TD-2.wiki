@@ -1,43 +1,43 @@
 = La Campagne de Russie (1812) =
 La '''Campagne de Russie''' est l'une des opérations militaires majeures des guerres napoléoniennes. Menée par '''Napoléon Ier''' en 1812, elle oppose la Grande Armée à l'Empire russe dirigé par le tsar '''Alexandre Ier'''. Cet affrontement se solde par un désastre humain et stratégique sans précédent pour la France.
-== Contexte et Origines du Conflit ==
+== Contexte et origines du conflit ==
 Les tensions entre Paris et Saint-Pétersbourg s'intensifient dès 1810 autour de plusieurs points de désaccord majeurs :
-* '''La rupture du Blocus Continental''' : Le tsar refuse d'appliquer strictly l'embargo contre les marchandises britanniques, pénalisant l'économie russe.
-* '''La question polonaise''' : La création du Grand-duché de Varsovie par Napoléon est perçue par la Russie comme une menace directe à ses frontières occidentales.
-* '''L'expansionnisme impérial''' : L'annexion de territoires allemands par la France, notamment le duché d'Oldenbourg, irrite profondément la cour russe.
-== La Grande Armée et le Franchissement du Niémen ==
+* '''La rupture du Blocus Continental''' : le tsar refuse d'appliquer strictly l'embargo contre les marchandises britanniques, pénalisant l'économie russe.
+* '''La question polonaise''' : la création du Grand-duché de Varsovie par Napoléon est perçue par la Russie comme une menace directe à ses frontières occidentales.
+* '''L'expansionnisme impérial''' : l'annexion de territoires allemands par la France, notamment le duché d'Oldenbourg, irrite profondément la cour russe.
+== La Grande Armée et le franchissement du Niémen ==
 Le '''24 juin 1812''', Napoléon franchit le fleuve Niémen à la tête d'une force gigantesque et multinationale rassemblant environ 600 000 hommes (Français, Allemands, Italiens, Polonais, Autrichiens et Prussiens).
 * C'est la plus grande force armée jamais rassemblée sur le continent européen à cette époque.
 * Face à elle, les armées russes commandées par le général '''Barclay de Tolly''' puis par le maréchal '''Koutouzov''' manquent d'effectifs consolidés et évitent l'affrontement direct.
-== La Stratégie Russe et la Progression vers Moscou ==
+== La Stratégie Russe et la progression vers Moscou ==
 Les Russes appliquent la tactique de la '''terre brûlée''' : ils se retirent en détruisant les récoltes, les villages et les dépôts de vivres pour priver l'envahisseur de toute ressource locale.
-* '''La Bataille de Smolensk (août 1812)''' : Les Français remportent la ville mais ne parviennent pas à encercler l'armée adverse.
-* '''La Bataille de la Moskova / Borodino (7 septembre 1812)''' : Choc frontal extrêmement meurtrier aux portes de Moscou. Napoléon reste maître du terrain, mais l'armée russe se replie en ordre sans capituler.
-== L'Incendie de Moscou et l'Attente Inutile ==
+* '''La Bataille de Smolensk (août 1812)''' : les Français remportent la ville mais ne parviennent pas à encercler l'armée adverse.
+* '''La Bataille de la Moskova / Borodino (7 septembre 1812)''' : choc frontal extrêmement meurtrier aux portes de Moscou. Napoléon reste maître du terrain, mais l'armée russe se replie en ordre sans capituler.
+== L'incendie de Moscou et l'attente inutile ==
 Le '''14 septembre 1812''', Napoléon entre dans Moscou désertée par la majorité de ses habitants. Dès le lendemain, sous l'impulsion du gouverneur Rostoptchine, de gigantesques incendies ravagent la ville en bois, détruisant plus des trois quarts des habitations et des réserves.
 * Napoléon s'installe au Kremlin et attend pendant plus d'un mois une offre de paix du tsar Alexandre Ier.
 * Face au silence obstiné du tsar et à l'approche de l'hiver, l'Empereur ordonne l'évacuation de Moscou le '''19 octobre 1812'''.
-== La Retraite Tragique et le Passage de la Bérézina ==
+== La retraite tragique et le passage de la Bérézina ==
 La retraite de Russie se transforme rapidement en calvaire tragique sous l'effet combiné du froid extrême (le "Général Hiver"), de la famine et des attaques incessantes des Cosaques.
-# '''Le Combat de Malo-Iaroslavets''' : Force Napoléon à emprunter la même route dévastée qu'à l'aller.
-# '''Le Passage de la Bérézina (26–29 novembre 1812)''' : Épisode d'un héroïsme exceptionnel où les pontonniers du général '''Eblé''' construisent des ponts dans l'eau glacée, permettant au restant de l'armée de franchir la rivière au prix de sacrifices énormes.
-== Bilan Humain et Conséquences Stratégiques ==
+# '''Le Combat de Malo-Iaroslavets''' : force Napoléon à emprunter la même route dévastée qu'à l'aller.
+# '''Le Passage de la Bérézina (26–29 novembre 1812)''' : épisode d'un héroïsme exceptionnel où les pontonniers du général '''Eblé''' construisent des ponts dans l'eau glacée, permettant au restant de l'armée de franchir la rivière au prix de sacrifices énormes.
+== Bilan Humain et conséquences stratégiques ==
 {|
 |+ Bilan estimé de la Campagne de Russie (1812)
 |-
-! Indice !! Pertes et Effectifs Estimés
+! Indice !! Pertes et effectifs estimés
 |-
-| '''Forces Françaises Engagées''' || ~600 000 hommes
+| '''Forces françaises engagées''' || ~600 000 hommes
 |-
-| '''Survivants de la Retraite''' || Moins de 50 000 hommes aptes au combat
+| '''Survivants de la retraite''' || Moins de 50 000 hommes aptes au combat
 |-
-| '''Pertes Russes Totalisées''' || ~250 000 tués, blessés ou disparus
+| '''Pertes Russes totalisées''' || ~250 000 tués, blessés ou disparus
 |}
-== Conséquences Géopolitiques Majeures ==
+== Conséquences géopolitiques ==
 L'anéantissement de la Grande Armée ébranle le prestige militaire de Napoléon Ier en Europe.
-* '''Formation de la Sixième Coalition''' : La Prusse puis l'Autriche rompent leur alliance avec la France et rejoignent la Russie.
-* '''Insurrection Germanique''' : Les États allemands se soulèvent contre la domination française, entraînant la Campagne d'Allemagne (1813).
-* '''Début de la Chute de l'Empire''' : Cette défaite marque le point de bascule irréversible menant à l'invasion de la France en 1814.
+* '''Formation de la Sixième Coalition''' : la Prusse puis l'Autriche rompent leur alliance avec la France et rejoignent la Russie.
+* '''Insurrection Germanique''' : les États allemands se soulèvent contre la domination française, entraînant la Campagne d'Allemagne (1813).
+* '''Début de la Chute de l'Empire''' : cette défaite marque le point de bascule irréversible menant à l'invasion de la France en 1814.
 
 ----
 ← [[Home|Retour à la page principale]]

@@ -6,11 +6,11 @@ Les batailles d'Iéna et de Friedland représentent l'apogée tactique et strat�
 
 Après la dissolution du Saint-Empire romain germanique et la création de la Confédération du Rhin en 1806, le Royaume de Prusse se sent directement menacé par l'hégémonie française. Encouragée par la Grande-Bretagne et l'Empire russe, la Prusse adresse un ultimatum à la France exigeant le retrait des troupes françaises au-delà du Rhin, déclenchant ainsi la guerre de la Quatrième Coalition.
 
-== La Bataille d'Iéna et le parallèle d'Auerstaedt (14 octobre 1806) ==
+== La bataille d'Iéna et le parallèle d'Auerstaedt (14 octobre 1806) ==
 
 Napoléon prend immédiatement l'initiative en envahissant la Saxe avec une vitesse de manœuvre foudroyante.
 
-=== Le Déroulement à Iéna ===
+=== Le déroulement à Iéna ===
 * '''Secteur d'Iéna''' : Napoléon affronte le corps d'armée principal saxo-prussien commandé par le prince de Hohenlohe.
 * '''L'Attaque du Plateau''' : Dès l'aube, profitant d'un brouillard dense, les troupes françaises s'emparent des hauteurs du Landgrafenberg.
 * '''La Charge de Cavalerie''' : Après l'affaiblissement des lignes prussiennes par l'artillerie massée, la cavalerie lourde de Murat disloque définitivement l'armée adverse.
@@ -20,22 +20,22 @@ Pendant que Napoléon bat la moitié de l'armée prussienne à Iéna, le maréch
 * Par une défense héroïque et des contre-attaques parfaitement synchronisées, Davout écrase l'élite de l'armée prussienne.
 * Le duc de Brunswick est mortellement blessé durant l'affrontement.
 
-=== Conséquences Immédiates ===
+=== Conséquences immédiates ===
 L'armée prussienne est détruite en une seule journée. Berlin tombe aux mains des Français le 27 octobre 1806, et Napoléon décrète peu après le Blocus Continental depuis la capitale prussienne.
 
-== La Campagne de Pologne et la Bataille de Friedland (14 juin 1807) ==
+== La Campagne de Pologne et la bataille de Friedland (14 juin 1807) ==
 
 L'armée russe du général Bennigsen restant engagée dans le conflit, la guerre se déplace dans les plaines glacées de Pologne. Après le choc très meurtrier mais indécis d'Eylau (février 1807), la décision finale intervient au printemps.
 
-=== Le Piège de Friedland ===
+=== Le piège de Friedland ===
 Le 14 juin 1807, l'armée russe franchit la rivière Alle et se détache sur la petite ville de Friedland. Apercevant l'erreur topographique de son adversaire, coincé dos à la rivière, Napoléon engage immédiatement l'ensemble de ses forces.
 
-=== L'Assaut Décisif ===
-# '''L'Attaque de l'Aile Droite''' : Le maréchal Ney mène une charge héroïque contre la ville de Friedland pour couper la seule voie de retraite russe.
-# '''Le Pilonnage d'Artillerie''' : Le général Sénarmont avance une batterie de 38 canons à moins de 120 mètres des rangs russes, balayant l'infanterie ennemie.
-# '''La Déroute Russe''' : Les forces russes sont rejetées dans la rivière Alle ; des milliers de soldats se noient ou sont faits prisonniers.
+=== L'Assaut décisif ===
+# '''L'Attaque de l'Aile Droite''' : le maréchal Ney mène une charge héroïque contre la ville de Friedland pour couper la seule voie de retraite russe.
+# '''Le Pilonnage d'Artillerie''' : le général Sénarmont avance une batterie de 38 canons à moins de 120 mètres des rangs russes, balayant l'infanterie ennemie.
+# '''La Déroute Russe''' : les forces russes sont rejetées dans la rivière Alle ; des milliers de soldats se noient ou sont faits prisonniers.
 
-== Comparaison des Deux Affrontements ==
+== Comparaison des deux affrontements ==
 
 {|
 |+ Bilan tactique des victoires d'Iéna et de Friedland
@@ -46,11 +46,11 @@ Le 14 juin 1807, l'armée russe franchit la rivière Alle et se détache sur la 
 |-
 ! Adversaire || Royaume de Prusse || Empire Russe
 |-
-! Effectifs Français || ~96 000 hommes (Iéna) + 27 000 (Auerstaedt) || ~80 000 hommes
+! Effectifs français || ~96 000 hommes (Iéna) + 27 000 (Auerstaedt) || ~80 000 hommes
 |-
-! Pertes Coalisées || ~45 000 hommes (tués, blessés, prisonniers) || ~20 000 hommes
+! Pertes coalisées || ~45 000 hommes (tués, blessés, prisonniers) || ~20 000 hommes
 |-
-! Impact Politique || Chute complète du Royaume de Prusse || Traités de Tilsit et alliance franco-russe
+! Impact politique || Chute complète du Royaume de Prusse || Traités de Tilsit et alliance franco-russe
 |}
 
 == Les Traités de Tilsit (Juillet 1807) ==

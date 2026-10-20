@@ -1,4 +1,4 @@
-= Les Victoires Décisives : Iéna (1806) et Friedland (1807) =
+= Les Victoires décisives : Iéna (1806) et Friedland (1807) =
 
 Les batailles d'Iéna et de Friedland représentent l'apogée tactique et stratégique de la Grande Armée napoléonienne. Elles mettent fin successivement à la Quatrième Coalition en écrasant la puissance militaire prussienne puis l'armée impériale russe.
 
@@ -6,7 +6,7 @@ Les batailles d'Iéna et de Friedland représentent l'apogée tactique et strat�
 
 Après la dissolution du Saint-Empire romain germanique et la création de la Confédération du Rhin en 1806, le Royaume de Prusse se sent directement menacé par l'hégémonie française. Encouragée par la Grande-Bretagne et l'Empire russe, la Prusse adresse un ultimatum à la France exigeant le retrait des troupes françaises au-delà du Rhin, déclenchant ainsi la guerre de la Quatrième Coalition.
 
-== La Bataille d'Iéna et le Parallèle d'Auerstaedt (14 octobre 1806) ==
+== La Bataille d'Iéna et le parallèle d'Auerstaedt (14 octobre 1806) ==
 
 Napoléon prend immédiatement l'initiative en envahissant la Saxe avec une vitesse de manœuvre foudroyante.
 
@@ -27,7 +27,7 @@ L'armée prussienne est détruite en une seule journée. Berlin tombe aux mains 
 
 L'armée russe du général Bennigsen restant engagée dans le conflit, la guerre se déplace dans les plaines glacées de Pologne. Après le choc très meurtrier mais indécis d'Eylau (février 1807), la décision finale intervient au printemps.
 
-=== La Piège de Friedland ===
+=== Le Piège de Friedland ===
 Le 14 juin 1807, l'armée russe franchit la rivière Alle et se détache sur la petite ville de Friedland. Apercevant l'erreur topographique de son adversaire, coincé dos à la rivière, Napoléon engage immédiatement l'ensemble de ses forces.
 
 === L'Assaut Décisif ===
@@ -60,8 +60,3 @@ Les traités signés sur un radeau au milieu du fleuve Niémen entre Napoléon I
 * La Russie adhère au Blocus Continental contre le Royaume-Uni.
 * L'Empire français atteint le sommet de sa puissance géopolitique sur le continent.
 
-== Sources et Bibliographie ==
-
-* Chandler, David, ''The Campaigns of Napoleon'', Scribner, 1966.
-* Garnier, Jacques, ''Friedland : 14 juin 1807'', Éditions SOGICO, 1990.
-* Notice documentaire : [https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na Article Wikipédia sur la Bataille d'Iéna]

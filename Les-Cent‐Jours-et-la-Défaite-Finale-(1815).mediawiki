@@ -1,0 +1,61 @@
+= Les Cent-Jours et la Défaite Finale (1815) =
+
+Les '''Cent-Jours''' désignent la période comprise entre le retour d'exil de Napoléon Ier depuis l'île d'Elbe le 1er mars 1815 et la seconde restauration du roi Louis XVIII le 8 juillet 1815. Cette aventure politique se termine par le désastre militaire de Waterloo et la chute définitive du Premier Empire.
+
+== Le Vol de l'Aigle (1er – 20 mars 1815) ==
+
+Relégué sur l'île d'Elbe depuis mai 1814, Napoléon observe l'impopularité croissante de la Seconde Restauration et les divisions entre les puissances européennes au Congrès de Vienne.
+
+=== L'Épopée du Retour ===
+* '''Le Débarquement''' : Le 1er mars 1815, Napoléon débarque au Golfe-Juan avec 1 100 hommes de sa garde.
+* '''La Route Napoléon''' : Il évite la Provence royaliste et remonte par les Alpes jusqu'à Grenoble.
+* '''La Rencontre de Laffrey (7 mars 1815)''' : Face aux troupes royales envoyées pour le stopper, Napoléon s'avance seul. Les soldats se rallient à lui avec enthousiasme.
+* '''L'Arrivée à Paris''' : Le 20 mars 1815, Napoléon entre au palais des Tuileries abandonné la nuit précédente par Louis XVIII.
+
+== La Tentative de Libéralisation Politique ==
+
+Pour rassurer la population et rallier les élites libérales, Napoléon entreprend une réforme des institutions impériales :
+* Rédaction de l''''Acte additionnel aux constitutions de l'Empire''' par le publiciste Benjamin Constant.
+* Création d'une Chambre des représentants élue et rétablissement de la liberté de la presse.
+* Instauration d'un régime de monarchie constitutionnelle d'apparence plus parlementaire.
+
+== La Campagne de Belgique et la Bataille de Waterloo ==
+
+Dès l'annonce du retour de Napoléon, les puissances réunies à Vienne le déclarent ''"hors-la-loi des nations"'' et forment la Septième Coalition. Napoléon décide de prendre l'offensive en Belgique pour séparer les armées britannique et prussienne avant leur jonction.
+
+=== Les Combats Préliminaires (16 juin 1815) ===
+* '''Bataille de Ligny''' : Napoléon bat l'armée prussienne de Blücher, qui réussit cependant à se replier en ordre.
+* '''Bataille de Quatre-Bras''' : Le maréchal Ney contient l'armée anglo-alliée de Wellington sans réussir à la détruire.
+
+=== Le Choc de Waterloo (18 juin 1815) ===
+Sur le plateau de Mont-Saint-Jean, près de Waterloo, Napoléon (72 000 hommes) affronte l'armée défensive du duc de Wellington (68 000 hommes).
+# '''L'Attaque Initiale''' : Les assauts français piétinent contre la ferme fortifiée de Hougoumont et la Haye Sainte.
+# '''Les Charges de Cavalerie''' : Les charges héroïques mais désordonnées du maréchal Ney échouent à briser les carrés d'infanterie britanniques.
+# '''L'Arrivée des Prussiens''' : Le corps prussien du général Bulow, puis l'armée de Blücher, surgissent sur le flanc droit français à Plancenoit. Le maréchal Grouchy, envoyé à leur poursuite, ne parvient pas à intervenir.
+# '''La Déroute''' : L'engagement ultime de la Moyenne Garde impériale échoue. La panique s'empare de l'armée française à l'exception de la Vieille Garde qui couvre la retraite.
+
+== La Seconde Abdication et la Fin de l'Empire ==
+
+{|
+|+ Chronologie de la chute finale de Napoléon
+|-
+! Date !! Événement Historique
+|-
+| '''22 juin 1815''' || Napoléon signe sa seconde abdication au palais de l'Élysée en faveur de son fils (Napoléon II).
+|-
+| '''25 juin 1815''' || Départ de Napoléon pour le château de Malmaison, puis direction Rochefort dans l'espoir de partir pour les États-Unis.
+|-
+| '''8 juillet 1815''' || Rentré à Paris dans les fourgons des armées alliées, Louis XVIII réintègre le trône de France.
+|-
+| '''15 juillet 1815''' || Napoléon se rend officiellement au capitaine Maitland à bord du navire britannique HMS ''Bellerophon''.
+|}
+
+== Le Second Traité de Paris et l'Exil à Sainte-Hélène ==
+
+=== Les Sanctions de la Seconde Restauration ===
+Le Second Traité de Paris (20 novembre 1815) impose des conditions très dures à la France :
+* Perte de territoires frontaliers (Sarre, Savoie, Landau).
+* Occupation militaire de 150 000 soldats alliés pendant trois ans et paiement d'une indemnité de guerre de 700 millions de francs.
+
+=== L'Ultime Exil ===
+Considéré comme prisonnier de guerre par les Britanniques, Napoléon est déporté sur l'île de '''Sainte-Hélène''', une terre rocailleuse isolée au milieu de l'Océan Atlantique Sud. Sous la garde stricte du gouverneur Hudson Lowe, il réside à Longwood House où il dicte ses mémoires jusqu'à sa mort le '''5 mai 1821'''.

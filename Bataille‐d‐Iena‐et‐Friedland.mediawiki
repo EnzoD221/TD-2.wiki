@@ -1,0 +1,67 @@
+= Les Victoires Décisives : Iéna (1806) et Friedland (1807) =
+
+Les batailles d'Iéna et de Friedland représentent l'apogée tactique et stratégique de la Grande Armée napoléonienne. Elles mettent fin successivement à la Quatrième Coalition en écrasant la puissance militaire prussienne puis l'armée impériale russe.
+
+== Contexte Géopolitique ==
+
+Après la dissolution du Saint-Empire romain germanique et la création de la Confédération du Rhin en 1806, le Royaume de Prusse se sent directement menacé par l'hégémonie française. Encouragée par la Grande-Bretagne et l'Empire russe, la Prusse adresse un ultimatum à la France exigeant le retrait des troupes françaises au-delà du Rhin, déclenchant ainsi la guerre de la Quatrième Coalition.
+
+== La Bataille d'Iéna et le Parallèle d'Auerstaedt (14 octobre 1806) ==
+
+Napoléon prend immédiatement l'initiative en envahissant la Saxe avec une vitesse de manœuvre foudroyante.
+
+=== Le Déroulement à Iéna ===
+* '''Secteur d'Iéna''' : Napoléon affronte le corps d'armée principal saxo-prussien commandé par le prince de Hohenlohe.
+* '''L'Attaque du Plateau''' : Dès l'aube, profitant d'un brouillard dense, les troupes françaises s'emparent des hauteurs du Landgrafenberg.
+* '''La Charge de Cavalerie''' : Après l'affaiblissement des lignes prussiennes par l'artillerie massée, la cavalerie lourde de Murat disloque définitivement l'armée adverse.
+
+=== L'Exploit d'Auerstaedt ===
+Pendant que Napoléon bat la moitié de l'armée prussienne à Iéna, le maréchal Davout, à la tête du seul 3e corps (27 000 hommes), affronte à Auerstaedt le gros des forces prussiennes (60 000 hommes sous le commandement du duc de Brunswick).
+* Par une défense héroïque et des contre-attaques parfaitement synchronisées, Davout écrase l'élite de l'armée prussienne.
+* Le duc de Brunswick est mortellement blessé durant l'affrontement.
+
+=== Conséquences Immédiates ===
+L'armée prussienne est détruite en une seule journée. Berlin tombe aux mains des Français le 27 octobre 1806, et Napoléon décrète peu après le Blocus Continental depuis la capitale prussienne.
+
+== La Campagne de Pologne et la Bataille de Friedland (14 juin 1807) ==
+
+L'armée russe du général Bennigsen restant engagée dans le conflit, la guerre se déplace dans les plaines glacées de Pologne. Après le choc très meurtrier mais indécis d'Eylau (février 1807), la décision finale intervient au printemps.
+
+=== La Piège de Friedland ===
+Le 14 juin 1807, l'armée russe franchit la rivière Alle et se détache sur la petite ville de Friedland. Apercevant l'erreur topographique de son adversaire, coincé dos à la rivière, Napoléon engage immédiatement l'ensemble de ses forces.
+
+=== L'Assaut Décisif ===
+# '''L'Attaque de l'Aile Droite''' : Le maréchal Ney mène une charge héroïque contre la ville de Friedland pour couper la seule voie de retraite russe.
+# '''Le Pilonnage d'Artillerie''' : Le général Sénarmont avance une batterie de 38 canons à moins de 120 mètres des rangs russes, balayant l'infanterie ennemie.
+# '''La Déroute Russe''' : Les forces russes sont rejetées dans la rivière Alle ; des milliers de soldats se noient ou sont faits prisonniers.
+
+== Comparaison des Deux Affrontements ==
+
+{|
+|+ Bilan tactique des victoires d'Iéna et de Friedland
+|-
+! Événement !! Bataille d'Iéna / Auerstaedt !! Bataille de Friedland
+|-
+! Date || 14 octobre 1806 || 14 juin 1807
+|-
+! Adversaire || Royaume de Prusse || Empire Russe
+|-
+! Effectifs Français || ~96 000 hommes (Iéna) + 27 000 (Auerstaedt) || ~80 000 hommes
+|-
+! Pertes Coalisées || ~45 000 hommes (tués, blessés, prisonniers) || ~20 000 hommes
+|-
+! Impact Politique || Chute complète du Royaume de Prusse || Traités de Tilsit et alliance franco-russe
+|}
+
+== Les Traités de Tilsit (Juillet 1807) ==
+
+Les traités signés sur un radeau au milieu du fleuve Niémen entre Napoléon Ier et le tsar Alexandre Ier consacrent la réorganisation de l'Europe :
+* La Prusse perd la moitié de son territoire au profit du Grand-duché de Varsovie et du Royaume de Westphalie.
+* La Russie adhère au Blocus Continental contre le Royaume-Uni.
+* L'Empire français atteint le sommet de sa puissance géopolitique sur le continent.
+
+== Sources et Bibliographie ==
+
+* Chandler, David, ''The Campaigns of Napoleon'', Scribner, 1966.
+* Garnier, Jacques, ''Friedland : 14 juin 1807'', Éditions SOGICO, 1990.
+* Notice documentaire : [https://fr.wikipedia.org/wiki/Bataille_d%27I%C3%A9na Article Wikipédia sur la Bataille d'Iéna]

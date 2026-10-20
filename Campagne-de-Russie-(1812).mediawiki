@@ -1,15 +1,50 @@
-== La Campagne de Russie (1812) ==
-
-La '''campagne de Russie''' est une campagne militaire menée par la Grande Armée de Napoléon Ier contre l'Empire russe d'Alexandre Ier.
-
-=== Les origines ===
-Les tensions diplomatiques et le non-respect du Blocus continental par la Russie poussent Napoléon à rassembler une armée de plus de 600 000 hommes pour franchir le Niemen en juin 1812.
-
-=== La stratégie de la terre brûlée ===
-Face à l'avancée française, l'armée russe évite le combat frontal et retraite en brûlant récoltes et villages. Après la sanglante bataille de la Moskova, Napoléon entre dans un Moscou déserté et ravagé par les flammes.
-
-=== La retraite tragique ===
-Faute de ravitaillement et face au refus du Tsar de négocier, la Grande Armée doit faire demi-tour. Le rigoureux hiver russe (« le Général Hiver ») et les attaques incessantes des Cosaques réduisent l'armée à une fraction de sa taille initiale.
+= La Campagne de Russie (1812) =
+La '''Campagne de Russie''' est l'une des opérations militaires majeures des guerres napoléoniennes. Menée par '''Napoléon Ier''' en 1812, elle oppose la Grande Armée à l'Empire russe dirigé par le tsar '''Alexandre Ier'''. Cet affrontement se solde par un désastre humain et stratégique sans précédent pour la France.
+== Contexte et Origines du Conflit ==
+Les tensions entre Paris et Saint-Pétersbourg s'intensifient dès 1810 autour de plusieurs points de désaccord majeurs :
+* '''La rupture du Blocus Continental''' : Le tsar refuse d'appliquer strictly l'embargo contre les marchandises britanniques, pénalisant l'économie russe.
+* '''La question polonaise''' : La création du Grand-duché de Varsovie par Napoléon est perçue par la Russie comme une menace directe à ses frontières occidentales.
+* '''L'expansionnisme impérial''' : L'annexion de territoires allemands par la France, notamment le duché d'Oldenbourg, irrite profondément la cour russe.
+== La Grande Armée et le Franchissement du Niémen ==
+Le '''24 juin 1812''', Napoléon franchit le fleuve Niémen à la tête d'une force gigantesque et multinationale rassemblant environ 600 000 hommes (Français, Allemands, Italiens, Polonais, Autrichiens et Prussiens).
+* C'est la plus grande force armée jamais rassemblée sur le continent européen à cette époque.
+* Face à elle, les armées russes commandées par le général '''Barclay de Tolly''' puis par le maréchal '''Koutouzov''' manquent d'effectifs consolidés et évitent l'affrontement direct.
+== La Stratégie Russe et la Progression vers Moscou ==
+Les Russes appliquent la tactique de la '''terre brûlée''' : ils se retirent en détruisant les récoltes, les villages et les dépôts de vivres pour priver l'envahisseur de toute ressource locale.
+* '''La Bataille de Smolensk (août 1812)''' : Les Français remportent la ville mais ne parviennent pas à encercler l'armée adverse.
+* '''La Bataille de la Moskova / Borodino (7 septembre 1812)''' : Choc frontal extrêmement meurtrier aux portes de Moscou. Napoléon reste maître du terrain, mais l'armée russe se replie en ordre sans capituler.
+== L'Incendie de Moscou et l'Attente Inutile ==
+Le '''14 septembre 1812''', Napoléon entre dans Moscou désertée par la majorité de ses habitants. Dès le lendemain, sous l'impulsion du gouverneur Rostoptchine, de gigantesques incendies ravagent la ville en bois, détruisant plus des trois quarts des habitations et des réserves.
+* Napoléon s'installe au Kremlin et attend pendant plus d'un mois une offre de paix du tsar Alexandre Ier.
+* Face au silence obstiné du tsar et à l'approche de l'hiver, l'Empereur ordonne l'évacuation de Moscou le '''19 octobre 1812'''.
+== La Retraite Tragique et le Passage de la Bérézina ==
+La retraite de Russie se transforme rapidement en calvaire tragique sous l'effet combiné du froid extrême (le "Général Hiver"), de la famine et des attaques incessantes des Cosaques.
+# '''Le Combat de Malo-Iaroslavets''' : Force Napoléon à emprunter la même route dévastée qu'à l'aller.
+# '''Le Passage de la Bérézina (26–29 novembre 1812)''' : Épisode d'un héroïsme exceptionnel où les pontonniers du général '''Eblé''' construisent des ponts dans l'eau glacée, permettant au restant de l'armée de franchir la rivière au prix de sacrifices énormes.
+== Bilan Humain et Conséquences Stratégiques ==
+{|
+|+ Bilan estimé de la Campagne de Russie (1812)
+|-
+! Indice !! Pertes et Effectifs Estimés
+|-
+| '''Forces Françaises Engagées''' || ~600 000 hommes
+|-
+| '''Survivants de la Retraite''' || Moins de 50 000 hommes aptes au combat
+|-
+| '''Pertes Russes Totalisées''' || ~250 000 tués, blessés ou disparus
+|}
+== Conséquences Géopolitiques Majeures ==
+L'anéantissement de la Grande Armée ébranle le prestige militaire de Napoléon Ier en Europe.
+* '''Formation de la Sixième Coalition''' : La Prusse puis l'Autriche rompent leur alliance avec la France et rejoignent la Russie.
+* '''Insurrection Germanique''' : Les États allemands se soulèvent contre la domination française, entraînant la Campagne d'Allemagne (1813).
+* '''Début de la Chute de l'Empire''' : Cette défaite marque le point de bascule irréversible menant à l'invasion de la France en 1814.
+== Bibliographie et Sources ==
+* Marie-Pierre Rey, ''L'effroyable tragédie : Une nouvelle histoire de la campagne de Russie'', Flammarion, 2012.
+* Curtis Cate, ''La Campagne de Russie - 1812'', Éditions Tallandier, 2006.
+* Jean Tulard, ''Napoléon ou le mythe du sauveur'', Fayard, 1987.
+* Thierry Lentz, ''Nouvelle histoire du Premier Empire'', Fayard, 2004.
+* Notice encyclopédique : [https://fr.wikipedia.org/wiki/Campagne_de_Russie Article Wikipédia sur la Campagne de Russie]
+* Document d'archives : [https://www.histoire-image.org/fr/etudes/campagne-russie-1812 Histoire par l'Image - 1812]
 
 ----
 ← [[Home|Retour à la page principale]]
